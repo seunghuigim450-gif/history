@@ -3,7 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#6d3ad1">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Study Log">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Study Log</title>
 <meta name="claude:search" content="Korean history study app with a panda mascot. Practice fill-in-the-blank, flashcards, multiple choice and OX quizzes, essay prompts and mock exams, and track progress with a virtual pet. Pastel, mobile-friendly study notebook.">
 
@@ -2883,5 +2889,6 @@ $("#htitle").textContent="판다 노트";document.title="판다 노트";
 renderTabs();setHH();VIEWS.home();
 })();
 </script>
+<script>if("serviceWorker" in navigator&&location.protocol.indexOf("http")===0){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}</script>
 </body>
 </html>
