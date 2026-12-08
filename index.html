@@ -2068,6 +2068,7 @@ let SUBJ="a";try{SUBJ=localStorage.getItem("hanguk-subj")||"a"}catch(e){}
 if(location.hash==="#hanguk-a")SUBJ="a";if(location.hash==="#hanguk-b")SUBJ="b";
 if(!DATA[SUBJ])SUBJ="a";
 const {TOPICS,BLANKS,CARDS,MCQ,OX,ESSAY,TIMELINE,YEARS,META,MOCK}=DATA[SUBJ];
+(()=>{const F={a:["서울 대학생들이 계엄령에 항의하였다", "야당과의 연립 정부를 구성하려 했다", "유령 유권자와 매수한 유권자의 표를 이용하기", "광주에서 신군부에 맞서 일어난 시위이다", "계엄군이 광주 시민에게 발포하였다", "경찰이 시위대에 발포하였다", "군대가 시위대에 대한 발포를 확대하였다", "3·15 부정 선거 → 김주열 시신 발견 → 이승만 하야 → 경무대 행진 시위", "대통령 간선제와 단원제", "경제 개발 계획을 수립하였다", "통일 운동이 활발해졌다", "박정희 정부가 남북 정상 회담을 추진하였다", "민주당 정부가 안정적으로 유지되었다", "언론에 대한 사전 검열을 실시하였다", "향토 예비군", "독도 영유권 확보", "독도의 한국 영유권을 확인하였다", "한미 상호 방위 조약 체결에 반대하였다", "청구권 협정에 따라 무상 3억 달러 등을 받기로 하였다", "한국의 수출 증대를 위한 지원", "참전 군인의 후유증", "농업 생산을 줄이고 서비스업을 육성하였다", "빈부 격차가 완전히 해소되었다", "남북 정상 회담 개최", "대통령의 중임 제한을 강화하였다", "중국과의 적대 관계를 강화하겠다", "상호 중상 비방과 무력 도발을 중지하기로 합의", "이산가족 상봉의 정례화", "대통령이 국회 의원 3분의 1을 추천", "법원의 승인을 받아야 긴급 조치를 발동할 수 있었다", "위반자를 군법 회의에서 재판하기도 하였다", "대통령 선거에서 야당 후보가 승리함", "수출 기업에 대한 세금을 크게 인상함", "1977년 수출 100억 달러를 달성하였다", "노동자들의 임금 인상을 요구한 투쟁이다", "도시 중심의 재개발 사업이다", "농업 기계화가 완전히 달성되었다", "노동자", "대학생이 주도하였다", "관련자 모두 공정한 재판을 받았다", "불교 – 정의 구현 전국 사제단", "광주에서 시민군이 발표하였다", "전태일이 근로 기준법 준수를 요구하며 분신하였다", "정부가 쌀 수매가를 인하하였다", "YH 무역 사건 → 부마 민주 항쟁 → 김영삼 제명 → 10·26 사태", "정부의 언론 탄압 중단", "원자재 가격의 하락", "박정희 사후 민간 정부가 구성되었다", "계엄 확대에 반대하는 시위가 전개되었다", "대학 자치 보장", "시민군이 전남 도청을 장악하였다", "정부가 군사 작전에 대해 즉시 사과하였다", "민주주의에 대한 시민의 열망을 보여 줌", "국가 보위 입법 회의 설치", "언론 보도 지침 폐지", "제5 공화국 정부에 대한 불만 확산", "박종철 사건 → 이한열 중태 → 4·13 호헌 조치 → 6·29 선언", "유신 헌법 개정", "3선 개헌 반대"],b:["민족 기업의 육성을 목표로 하였다", "조선 교육령 개정으로 설립 허가를 받았다", "조선어학회 – 브나로드 운동", "일제 강점기 이전부터 국내에 확산되었다", "사회주의 세력의 민족 협동 전선 모색", "전국에 지회를 조직하였다", "일제의 탄압과 방해", "서울에서만 시위가 일어났다", "", "일본으로 쌀을 반출하는 데 이용", "남촌에 한국인 상점가가 집중되었다", "농민 조합이 일본 경찰과 손잡고 활동하였다", "일제의 정책에 협조하였다", "대구 노동자들이 일으켰다", "물산 장려회 – 국산품 애용 운동", "농민의 자발적 참여로 시작되었다", "타율성론 – 고대 단계에 머묾", "정인보 – 조선학 운동", "문화 통치", "한글 강습회 개최", "천도교 – 신사 참배 거부", "소련 – 5개년 계획 추진", "남부 쌀, 북부 면화 증산", "조선어 교과목 폐지", "농민 조합", "놋그릇 등 금속 공출", "토지 조사 사업 시작", "조선 은행", "독립 전쟁이 이미 성공했다고 판단하였다", "관동 대지진", "무장 투쟁 노선을 강조하였다", "약소 민족 해방 만세", "청진 항만 노동자 총파업", "경부선", "신간회 운동", "조선 교육회", "식민지 확대 중단과 평화 외교", "남부 경공업 지대 확대", "물자 절약 운동"]}[SUBJ]||[];if(SUBJ==="b"&&MCQ[8])Object.assign(MCQ[8],{"q": "신간회 강령에 해당하는 것은?", "o": ["자치권 획득", "실력 양성 우선", "사회주의 혁명 완수", "일제와의 타협", "기회주의 일체 부인"], "a": 4});MCQ.forEach((m,i)=>{if(m.o.length<5&&F[i]&&!m.o.includes(F[i]))m.o.push(F[i])})})();
 document.querySelectorAll("#subj button").forEach(b=>{b.classList.toggle("on",b.dataset.s===SUBJ);b.onclick=()=>{if(b.dataset.s===SUBJ)return;try{localStorage.setItem("hanguk-subj",b.dataset.s)}catch(e){}location.hash="hanguk-"+b.dataset.s;location.reload()}});
 $("#hsub").textContent=META.sub;
 const TMAP={};TOPICS.forEach(t=>TMAP[t.id]=t);
@@ -2755,7 +2756,7 @@ const bags={};
 function take(key,pool,n=10){const out=[];let bag=bags[key]||[];while(out.length<n&&pool.length){if(!bag.length)bag=shuffle(pool);let k=bag.findIndex(x=>!out.includes(x));out.push(bag.splice(k<0?0:k,1)[0])}bags[key]=bag;return out}
 /* ── 3차 기능 ── */
 const menuScreen=(name,fn)=>{const run=()=>{mark(name,run);fn()};return run};
-const four=(right,pool)=>shuffle([right,...shuffle([...new Set(pool)].filter(v=>v!==right)).slice(0,3)]);
+const four=(right,pool)=>shuffle([right,...shuffle([...new Set(pool)].filter(v=>v!==right)).slice(0,4)]);
 function drill(title,list,make,next){let i=0,ok=0;const miss=[];
   const draw=()=>{const a=clear();
     if(i>=list.length){a.innerHTML=`<div class="card done"><div class="big">${ok}/${list.length}</div>${miss.length?`<button class="btn" id="retry">틀린 ${miss.length}개 다시</button>`:"<p>모두 맞혔어요.</p>"}${next?'<p><button class="btn" id="more">다음 10문제</button></p>':""}</div>`;if(next)$("#more").onclick=next;const r=$("#retry");if(r)r.onclick=()=>drill(title,shuffle(miss),make,next);return}
@@ -2778,7 +2779,7 @@ VIEWS.sum=o=>{sum4(o);const x=X();x.memo=x.memo||{};const key=SUBJ+sumT;
   $("#sumbody").insertAdjacentHTML("afterend",`<h2 class="sec">내 메모</h2><textarea class="field" id="memo" placeholder="헷갈리는 점, 선생님이 강조한 내용"></textarea>`);
   const m=$("#memo");m.value=x.memo[key]||"";m.oninput=()=>{x.memo[key]=m.value;save()}};
 const home4=VIEWS.home;
-VIEWS.home=o=>{home4(o);const M=[["연도 맞히기","4지선다 15문제",yearQuiz],["용어 찾기","뜻 보고 고르기",termQuiz],["오답 노트","틀린 것만 정리",wrongNote]];
+VIEWS.home=o=>{home4(o);const M=[["연도 맞히기","5지선다 15문제",yearQuiz],["용어 찾기","뜻 보고 고르기",termQuiz],["오답 노트","틀린 것만 정리",wrongNote]];
   const menu=$("#app .menu");M.forEach(m=>{const b=document.createElement("button");b.innerHTML=`${m[0]}<span>${m[1]}</span>`;b.onclick=e=>{e.stopPropagation();m[2]()};menu.appendChild(b)})};
 /* ── 순서 배열 (10문제씩, 계속) ── */
 const orderQuiz=menuScreen("orderq",()=>{
@@ -2787,13 +2788,13 @@ const orderQuiz=menuScreen("orderq",()=>{
   const draw=()=>{const a=clear();
     if(i>=10){a.innerHTML=`<div class="card done"><div class="big">${ok}/10</div><p>${set}세트 완료</p><button class="btn" id="more">다음 10문제</button></div>`;$("#more").onclick=()=>{set++;i=0;ok=0;draw()};return}
     const seen=new Set(),years=pool.slice().sort((p,q)=>p[0]-q[0]).filter(y=>!seen.has(y[1])&&seen.add(y[1])).map(y=>y[1]);
-    const at=Math.random()*Math.max(1,years.length-5)|0,near=years.slice(at,at+6);
-    const four4=shuffle(shuffle(near).slice(0,4).map(v=>shuffle(pool.filter(y=>y[1]===v))[0]));
-    const answer=four4.slice().sort((p,q)=>p[0]-q[0]);let sel=[],fin=false;
-    a.innerHTML=`<h2 class="sec">순서 배열</h2><p class="muted">${set}세트 · ${i+1}/10 · 먼저 일어난 것부터 누르세요 (다시 누르면 취소)</p><div class="card"><div class="ord" id="ord">${four4.map((y,n)=>`<button data-i="${n}"><span class="n"></span><span>${esc(y[3])}</span></button>`).join("")}</div><div id="fb"></div></div><button class="btn" id="nextq" style="display:none;width:100%">${i<9?"다음 ›":"결과 보기"}</button>`;
+    const at=Math.random()*Math.max(1,years.length-6)|0,near=years.slice(at,at+7);
+    const five=shuffle(shuffle(near).slice(0,5).map(v=>shuffle(pool.filter(y=>y[1]===v))[0]));
+    const N=five.length,answer=five.slice().sort((p,q)=>p[0]-q[0]);let sel=[],fin=false;
+    a.innerHTML=`<h2 class="sec">순서 배열</h2><p class="muted">${set}세트 · ${i+1}/10 · 먼저 일어난 것부터 ${N}개를 차례로 누르세요 (다시 누르면 취소)</p><div class="card"><div class="ord" id="ord">${five.map((y,n)=>`<button data-i="${n}"><span class="n"></span><span>${esc(y[3])}</span></button>`).join("")}</div><div id="fb"></div></div><button class="btn" id="nextq" style="display:none;width:100%">${i<9?"다음 ›":"결과 보기"}</button>`;
     const box=$("#ord"),paint=()=>[...box.children].forEach((b,n)=>{const k=sel.indexOf(n);b.classList.toggle("sel",k>=0);b.querySelector(".n").textContent=k>=0?k+1:""});
     box.onclick=e=>{const b=e.target.closest("button");if(!b||fin)return;const n=+b.dataset.i;sel=sel.includes(n)?sel.filter(x=>x!==n):sel.concat(n);paint();
-      if(sel.length<4)return;fin=true;const right=sel.every((n,k)=>four4[n]===answer[k]);if(right)ok++;sel.forEach((n,k)=>box.children[n].classList.add(four4[n]===answer[k]?"ok":"no"));
+      if(sel.length<N)return;fin=true;const right=sel.every((n,k)=>five[n]===answer[k]);if(right)ok++;sel.forEach((n,k)=>box.children[n].classList.add(five[n]===answer[k]?"ok":"no"));
       $("#fb").innerHTML=`<div class="exp"><b>${right?"정답":"정답 순서"}</b><br>${answer.map(y=>`${y[1]} ${esc(y[2]||"")} · ${esc(y[3])}`).join("<br>")}</div>`;$("#nextq").style.display=""};
     $("#nextq").onclick=()=>{i++;draw()}};
   draw()});
